@@ -1,0 +1,69 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    background: #000; 
+    color: #fff; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    width: 1920px;
+    height: 1080px;
+}
+
+#game-container { width: 100%; height: 100%; position: relative; }
+.screen { 
+    display: none; 
+    width: 100%; 
+    height: 100%; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    background: linear-gradient(to bottom, #1a472a, #0d2114);
+}
+.screen.active { display: flex; }
+
+.game-title { font-size: 120px; margin-bottom: 60px; color: #7cfc00; text-shadow: 4px 4px #000; }
+
+.focusable { 
+    padding: 20px 50px; 
+    margin: 15px; 
+    background: #333; 
+    border: 5px solid transparent; 
+    font-size: 40px; 
+    cursor: pointer;
+    transition: 0.2s;
+}
+.focusable:focus { 
+    border-color: #fff; 
+    background: #555; 
+    transform: scale(1.1);
+    outline: none;
+}
+
+.hud { position: absolute; top: 40px; width: 90%; display: flex; justify-content: space-between; font-size: 40px; }
+
+.battlefield { 
+    display: flex; 
+    width: 80%; 
+    height: 600px; 
+    justify-content: space-between; 
+    align-items: center; 
+    background: rgba(0,0,0,0.3); 
+    border-radius: 50px;
+    padding: 0 100px;
+}
+
+.character { position: relative; text-align: center; }
+.sprite { width: 200px; height: 300px; margin-bottom: 20px; background-size: contain; background-repeat: no-repeat; background-position: center; }
+
+.stickman { background-color: #8b4513; border-radius: 20px; } /* Placeholder */
+.diamondman { background-color: #00ffff; border-radius: 20px; box-shadow: 0 0 30px #00ffff; }
+.enemy .sprite { background-color: #ff4500; border-radius: 20px; }
+
+.hp-bar { width: 200px; height: 20px; background: #444; border: 2px solid #fff; margin-bottom: 10px; }
+.hp-fill { width: 100%; height: 100%; background: #0f0; transition: width 0.3s; }
+
+.hidden { display: none; }
+
+.package-card { background: #222; border: 4px solid #444; padding: 40px; border-radius: 20px; text-align: center; }
+.package-card .price { color: #ffd700; font-weight: bold; margin-top: 20px; }
+
+.controls-hint { position: absolute; bottom: 50px; font-size: 30px; opacity: 0.7; }

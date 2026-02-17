@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1920, height=1080, initial-scale=1.0">
+    <title>Forest Adventure</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+    <div id="game-container">
+        <!-- Main Menu -->
+        <div id="menu-screen" class="screen active">
+            <h1 class="game-title">FOREST ADVENTURE</h1>
+            <div class="menu-options">
+                <div id="btn-start" class="focusable" tabindex="0">START ADVENTURE</div>
+                <div id="btn-shop" class="focusable" tabindex="0">HERO SHOP (RUBIES)</div>
+            </div>
+            <div class="currency-display">RUBIES: <span id="ruby-count">0</span></div>
+        </div>
+
+        <!-- Battle Screen -->
+        <div id="battle-screen" class="screen">
+            <div class="hud">
+                <div class="stage-info">STAGE: <span id="stage-num">1</span> | WAVE: <span id="wave-num">1</span>/5</div>
+                <div class="ruby-info">RUBIES: <span id="battle-rubies">0</span></div>
+            </div>
+            
+            <div class="battlefield">
+                <div id="player-party">
+                    <div id="hero-stickman" class="character hero">
+                        <div class="hp-bar"><div class="hp-fill"></div></div>
+                        <div class="sprite stickman"></div>
+                        <div class="label">Stick Man</div>
+                    </div>
+                    <div id="hero-diamondman" class="character hero hidden">
+                        <div class="hp-bar"><div class="hp-fill"></div></div>
+                        <div class="sprite diamondman"></div>
+                        <div class="label">Diamond Man</div>
+                    </div>
+                </div>
+
+                <div id="enemy-side">
+                    <div id="active-enemy" class="character enemy">
+                        <div class="hp-bar"><div class="hp-fill"></div></div>
+                        <div class="sprite"></div>
+                        <div class="label">Enemy</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-hint">Press [ENTER] to Attack!</div>
+        </div>
+
+        <!-- Shop Screen -->
+        <div id="shop-screen" class="screen">
+            <h2>HERO PACKAGES</h2>
+            <div class="package-card focusable" id="pkg-diamond" tabindex="0">
+                <h3>DIAMOND PACKAGE</h3>
+                <p>Diamond Man + 300 Rubies</p>
+                <p>Items: Lvl 1 Sword, Shield, Cloak, Boots</p>
+                <div class="price">COST: 500 RUBIES</div>
+            </div>
+            <div id="btn-back-shop" class="focusable" tabindex="0">BACK</div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
